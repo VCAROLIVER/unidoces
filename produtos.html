@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Produtos - Unidoces</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <h1 class="logo">UNIDOCES</h1>
+
+        <nav>
+            <ul class="menu">
+
+                <li><a href="index.html">Home</a></li>
+                <li><a href="produtos.html">Produtos</a></li>
+                <li><a href="pedidos.html">Pedidos</a></li>
+                <li><a href="clientes.html">Clientes</a></li>
+                <li><a href="contato.html">Contato</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- PRODUTOS -->
+    <section class="produtos">
+
+        <h2>Nossos Produtos</h2>
+
+        <div class="cards">
+
+            <!-- CARD 1 -->
+            <div class="card">
+
+                <img src="img/bolo.jpeg" alt="Bolo">
+
+                <h3>Bolo de Morango</h3>
+
+                <p>R$ 35,00</p>
+
+<button onclick="adicionarPedido('Bolo de Morango', 35, 'img/bolo.jpeg')">
+    Adicionar
+</button>
+
+            </div>
+
+            <!-- CARD 2 -->
+            <div class="card">
+
+                <img src="img/cupcake.jpeg" alt="Cupcake">
+
+                <h3>Cupcake Gourmet</h3>
+
+                <p>R$ 12,00</p>
+
+ <button onclick="adicionarPedido('Cupcake Gourmet', 12, 'img/cupcake.jpeg')">
+    Adicionar
+</button>
+
+            </div>
+
+            <!-- CARD 3 -->
+            <div class="card">
+
+                <img src="img/brigadeiro.jpeg" alt="Brigadeiro">
+
+                <h3>Brigadeiro Gourmet</h3>
+
+                <p>R$ 5,00</p>
+
+  <button onclick="adicionarPedido('Brigadeiro Gourmet', 5, 'img/brigadeiro.jpeg')">
+    Adicionar
+</button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
